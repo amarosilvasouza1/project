@@ -1,0 +1,7 @@
+openai-whisper
+sounddevice
+numpy
+scipy
+pynput
+spotipy
+discord.py

@@ -1,0 +1,33 @@
+{
+  "input_device": 1,
+  "input_device_name": "Microfone (3- fifine Headset) (MME)",
+  "output_device": 13,
+  "output_device_name": "Alto-falantes (3- fifine Headset) (Windows DirectSound)",
+  "whisper_model": "medium",
+  "processing_device": "cuda",
+  "llm_backend": "openrouter",
+  "tts_enabled": true,
+  "whatsapp_audio": true,
+  "tts_backend": "omnivoice",
+  "tts_render_all": true,
+  "openrouter_keys": {
+    "gpt": "YOUR_OPENROUTER_API_KEY_HERE"
+  },
+  "openrouter_selected_key_name": "gpt",
+  "openrouter_model": "mistralai/mistral-small-2603",
+  "spotify_client_id": "YOUR_SPOTIFY_CLIENT_ID_HERE",
+  "spotify_client_secret": "YOUR_SPOTIFY_CLIENT_SECRET_HERE",
+  "spotify_redirect_uri": "http://127.0.0.1:9090",
+  "discord_bot_token": "YOUR_DISCORD_BOT_TOKEN_HERE",
+  "omnivoice_gender": "female",
+  "omnivoice_age": "young adult",
+  "omnivoice_pitch": "",
+  "omnivoice_style": "",
+  "omnivoice_accent": "portuguese accent",
+  "omnivoice_speed": 1.0,
+  "debug_mode": true,
+  "authorized_users_whatsapp": [
+    "Amaro Silva"
+  ],
+  "authorized_users_discord": []
+}
